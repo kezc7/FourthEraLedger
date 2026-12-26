@@ -1,0 +1,13 @@
+{
+  "form_id": "0x00000803",
+  "editor_id": "FEL_Book04_ListeningToBronze",
+  "title": "Listening to the Bronze: A Miner's Primer",
+  "author": "Maren Silver-Pick",
+  "in_world_date": "4E 189",
+  "value": 30,
+  "weight": 1.0,
+  "model": "Clutter\\Books\\BasicBook05a.nif",
+  "inventory_art": "0x000153F5",
+  "summary": "A Reach surveyor's field guide to Markarth's Dwemer masonry, pressurized steam conduits, Karth River runoff, and the stillness left behind since 1E 700.",
+  "text": "<p align=\"center\"><b>Listening to the Bronze</b></p>\n<p align=\"center\"><i>A Miner's Primer on Markarth and the Deep Rock, by Maren Silver-Pick, 4E 189</i></p>\n[pagebreak]\n<p align=\"left\">No newcomer sleeps well his first week in Markarth. The beds are carved from cold stone, the lanterns buzz softly along the stairways, and the waterfalls spill ceaselessly down toward the Karth River like iron bells muffled in wool. Yet veterans know the city's true rhythm lives beneath your boots, inside the ribbed bronze pipes the Dwemer left threaded through the mountain before they vanished from the world in 1E 700.</p>\n<p align=\"left\">When surveying silver seams near the older galleries, put your ear against a seam-brace before lifting a pick. Natural limestone rings dull and short, a flat thud that swallows the tap. Dwarven stonework, by contrast, carries a faint hollow whine whenever distant steam still breathes behind the wall. Break through the wrong flagstone without checking first and you will trade a good pair of lungs for a faceful of scalding vapor.</p>\n[pagebreak]\n<p align=\"left\">Foremen who boast they understand Nchuand-Zel are usually selling something stolen or trying to look brave in front of the guards. The truth is humbler. We borrow the Dwemer's halls the way swallows borrow the eaves of a temple: we patch the hinges we can reach, haul out scrap cogs that fit our wagons, and keep iron gates bolted between our lamps and the dark beyond. When a brass conduit stops humming after centuries of steady pressure, nobody celebrates. It only means something deeper below has finally shifted.</p>\n<p align=\"left\">Silver in the Reach runs stubborn, tucked inside gray quartz veined with wet rust. In Cidhna Mine the air smells permanently of sour oil and sharp flint, and every lamp-wick burns twice as bright as it does in open wind. Carry chalk to mark your return turnings, count your breaths before crossing slick grates, and leave any ticking sphere lying face-down where you found it. Gold spends cleanly in Whiterun; curiosity leaves boots empty at the bottom of a shaft.</p>"
+}

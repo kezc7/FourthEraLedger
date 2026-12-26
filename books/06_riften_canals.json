@@ -1,0 +1,13 @@
+{
+  "form_id": "0x00000805",
+  "editor_id": "FEL_Book06_RiftenCanals",
+  "title": "The Canal-Keeper's Almanac of Riften",
+  "author": "Bramwell Reed",
+  "in_world_date": "4E 191",
+  "value": 24,
+  "weight": 1.0,
+  "model": "Clutter\\Books\\BasicBook03.nif",
+  "inventory_art": "0x000153D4",
+  "summary": "A lock-warden's wry seasonal guide to Lake Honrich's water levels, Black-Briar mead barges, birch rot, and unexplained chalk marks near Riften's cellar grates.",
+  "text": "<p align=\"center\"><b>The Canal-Keeper's Almanac of Riften</b></p>\n<p align=\"center\"><i>Being the Practical Observations of Bramwell Reed, Lock-Warden, 4E 191</i></p>\n[pagebreak]\n<p align=\"left\">Every fool who paints Riften sets his easel on the dry bridge beside the Temple of Mara, where the birch leaves drift like beaten copper and Lake Honrich catches the sunset. Let him climb beneath the pilings with a tallow-lantern and a pry-bar after spring thaw. That is where Riften truly keeps its secrets: in green water slapping wet cedar, iron chains furred with silt, and oak gates that swell shut the moment you turn your back.</p>\n<p align=\"left\"><i>Morning Star to First Seed:</i> Check the lower sluice-pins daily for birch rot and ice wedges. Do not pry a frozen lever with a pitchfork; I broke two good iron teeth last winter and listened to the smith laugh halfway across the market. Black-Briar mead barges ride low after the first thaw and demand clear passage before noon, unless you enjoy explaining delays to women who carry silver rings and very short tempers.</p>\n[pagebreak]\n<p align=\"left\"><i>Rain's Hand to Last Seed:</i> Water levels climb half a cubit whenever mountain storms stall over the Velothi ridge. Reeds choke the south grate fast. You will also find small chalk scratches cut softly beside cellar doors and dock posts along the lower tier. Do not scrub them off with river sand. I swept one tidy before Midyear and found my wooden lunch-pail floating neatly upside down beneath the north pier before dusk. Whoever keeps those marks prefers them left dry and unspoken.</p>\n<p align=\"left\"><i>Hearthfire to Evening Star:</i> Clear the lantern hoods of dead moths and keep spare tar close beside the boat-shed. The Ratway grates moan on cold nights when wind drives west from the lake; ignore the sound, grease the chains, and lock the upper winch before heading home to the Bee and Barb. Good cider warms the chest faster than brave curiosity ever will.</p>"
+}
